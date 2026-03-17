@@ -174,6 +174,11 @@ export default function Header() {
           </a>
         </div>
 
+        {/* Mobile lang toggle (shown only on mobile, next to hamburger) */}
+        <div className="mobile-lang-toggle">
+          <LangToggle />
+        </div>
+
         {/* Hamburger */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
@@ -235,11 +240,6 @@ export default function Header() {
           }}
           className="mobile-menu"
         >
-          {/* Language toggle at top of mobile menu */}
-          <div style={{ paddingBottom: '8px', borderBottom: '1px solid #f5f5f5' }}>
-            <LangToggle />
-          </div>
-
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -273,6 +273,7 @@ export default function Header() {
       )}
 
       <style>{`
+        .mobile-lang-toggle { display: none; }
         @media (max-width: 1024px) {
           .header-contact { display: none !important; }
         }
@@ -280,6 +281,7 @@ export default function Header() {
           .desktop-nav { display: none !important; }
           .header-right { display: none !important; }
           .hamburger { display: flex !important; }
+          .mobile-lang-toggle { display: flex; align-items: center; }
         }
         @media (min-width: 769px) {
           .mobile-menu { display: none !important; }
