@@ -1,0 +1,437 @@
+{
+  "categories": [
+    {
+      "id": "appetizers",
+      "name": "Закуски",
+      "nameUz": "Mazzalar",
+      "nameEn": "Appetizers"
+    },
+    {
+      "id": "spreads",
+      "name": "Намазки",
+      "nameUz": "Surtmalar",
+      "nameEn": "Spreads"
+    },
+    {
+      "id": "crudo",
+      "name": "Крудо",
+      "nameUz": "Krudo",
+      "nameEn": "Crudo"
+    },
+    {
+      "id": "breakfast",
+      "name": "Завтраки",
+      "nameUz": "Nonushtalar",
+      "nameEn": "Breakfast"
+    },
+    {
+      "id": "salads",
+      "name": "Салаты",
+      "nameUz": "Salatlar",
+      "nameEn": "Salads"
+    },
+    {
+      "id": "soups",
+      "name": "Супы",
+      "nameUz": "Sho'rvalar",
+      "nameEn": "Soups"
+    },
+    {
+      "id": "desserts",
+      "name": "Десерты",
+      "nameUz": "Desertlar",
+      "nameEn": "Desserts"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "app-01",
+      "name": {
+        "ru": "Самса с бараниной",
+        "uz": "Qo'zilik samsa",
+        "en": "Lamb Samsa"
+      },
+      "description": {
+        "ru": "Традиционная самса из слоёного теста, фаршированная сочной бараниной с луком и зирой, запечённая в тандыре",
+        "uz": "Tandirda pishirilgan, piyoz va zira bilan to'ldirilgan qo'zilik go'shtli an'anaviy varaqli xamirdan samsa",
+        "en": "Traditional flaky pastry filled with juicy lamb, onion and cumin, baked in a tandoor"
+      },
+      "price": 28000,
+      "category": "appetizers",
+      "active": true
+    },
+    {
+      "id": "app-02",
+      "name": {
+        "ru": "Долма из виноградных листьев",
+        "uz": "Uzum bargli dolma",
+        "en": "Grape Leaf Dolma"
+      },
+      "description": {
+        "ru": "Нежные виноградные листья, фаршированные рисом, мясом и ароматными травами, поданные с мацони",
+        "uz": "Guruch, go'sht va xushbo'y o'tlar bilan to'ldirilgan nozik uzum barglari, matsoni bilan uzatiladi",
+        "en": "Tender grape leaves stuffed with rice, meat and aromatic herbs, served with matsoni"
+      },
+      "price": 35000,
+      "category": "appetizers",
+      "active": true
+    },
+    {
+      "id": "app-03",
+      "name": {
+        "ru": "Ассорти из запечённых овощей",
+        "uz": "Qovurilgan sabzavotlar assortisi",
+        "en": "Roasted Vegetable Medley"
+      },
+      "description": {
+        "ru": "Сезонные овощи, запечённые на углях с оливковым маслом, чесноком и свежей зеленью",
+        "uz": "Zaytun moyi, sarimsoq va yangi ko'katlar bilan ko'mirda pishirilgan mavsumiy sabzavotlar",
+        "en": "Seasonal vegetables roasted over charcoal with olive oil, garlic and fresh herbs"
+      },
+      "price": 32000,
+      "category": "appetizers",
+      "active": true
+    },
+    {
+      "id": "spr-01",
+      "name": {
+        "ru": "Хумус с кедровыми орехами",
+        "uz": "Qarag'ay yong'oqli xummus",
+        "en": "Hummus with Pine Nuts"
+      },
+      "description": {
+        "ru": "Шелковистый хумус из нута с тахини, оливковым маслом и поджаренными кедровыми орехами",
+        "uz": "Tahini, zaytun moyi va qovurilgan qarag'ay yong'oqlari bilan ipak kabi no'xatdan xummus",
+        "en": "Silky chickpea hummus with tahini, olive oil and toasted pine nuts"
+      },
+      "price": 24000,
+      "category": "spreads",
+      "active": true
+    },
+    {
+      "id": "spr-02",
+      "name": {
+        "ru": "Мутабаль",
+        "uz": "Mutabbal",
+        "en": "Mutabbal"
+      },
+      "description": {
+        "ru": "Дымный паштет из запечённых баклажанов с тахини, лимоном и чесноком, украшенный гранатом",
+        "uz": "Tahini, limon va sarimsoq bilan qovurilgan baklajandan tutunli pashtet, anor bilan bezatilgan",
+        "en": "Smoky roasted aubergine pâté with tahini, lemon and garlic, garnished with pomegranate"
+      },
+      "price": 26000,
+      "category": "spreads",
+      "active": true
+    },
+    {
+      "id": "spr-03",
+      "name": {
+        "ru": "Аджика из свежих томатов",
+        "uz": "Yangi pomidorli adjika",
+        "en": "Fresh Tomato Adjika"
+      },
+      "description": {
+        "ru": "Острая аджика домашнего приготовления из спелых помидоров, сладкого перца и специй",
+        "uz": "Pishiq pomidor, shirin qalampir va ziravorlardan tayyorlangan uy usulida achchiq adjika",
+        "en": "Homemade spicy adjika from ripe tomatoes, sweet peppers and spices"
+      },
+      "price": 18000,
+      "category": "spreads",
+      "active": true
+    },
+    {
+      "id": "cru-01",
+      "name": {
+        "ru": "Крудо из лосося",
+        "uz": "Losos krudo",
+        "en": "Salmon Crudo"
+      },
+      "description": {
+        "ru": "Тонкие ломтики свежего лосося с лимонным маслом, каперсами, цедрой и морской солью",
+        "uz": "Limon yog'i, kapers, qobiq va dengiz tuzi bilan yangi lososning ingichka bo'laklari",
+        "en": "Thin slices of fresh salmon with lemon oil, capers, zest and sea salt"
+      },
+      "price": 72000,
+      "category": "crudo",
+      "active": true
+    },
+    {
+      "id": "cru-02",
+      "name": {
+        "ru": "Тунец с кунжутом",
+        "uz": "Kunjutli tuna",
+        "en": "Sesame Tuna"
+      },
+      "description": {
+        "ru": "Маринованный тунец с кунжутным маслом, имбирём, соевым соусом и свежим кориандром",
+        "uz": "Kunjut moyi, zanjabil, soya sousi va yangi koriandr bilan marinlangan tuna",
+        "en": "Marinated tuna with sesame oil, ginger, soy sauce and fresh coriander"
+      },
+      "price": 85000,
+      "category": "crudo",
+      "active": true
+    },
+    {
+      "id": "cru-03",
+      "name": {
+        "ru": "Морской окунь с трюфелем",
+        "uz": "Trüfel yog'li dengiz oquni",
+        "en": "Sea Bass with Truffle"
+      },
+      "description": {
+        "ru": "Свежий морской окунь с каплями трюфельного масла, микрозеленью и хрустящими каперсами",
+        "uz": "Trüfel yog'i tomchilari, mikro ko'katlar va xrustli kapers bilan yangi dengiz oquni",
+        "en": "Fresh sea bass with truffle oil drops, micro greens and crispy capers"
+      },
+      "price": 95000,
+      "category": "crudo",
+      "active": true
+    },
+    {
+      "id": "brk-01",
+      "name": {
+        "ru": "Яйца Бенедикт с лососем",
+        "uz": "Lasonli Benedikt tuxumlari",
+        "en": "Eggs Benedict with Salmon"
+      },
+      "description": {
+        "ru": "Яйца-пашот на поджаренном хлебе с копчёным лососем и голландским соусом ручной работы",
+        "uz": "Dudlangan losos va qo'lda tayyorlangan golland sousi bilan qovurilgan nonda po'shert tuxumlar",
+        "en": "Poached eggs on toasted bread with smoked salmon and hand-made hollandaise"
+      },
+      "price": 48000,
+      "category": "breakfast",
+      "active": true
+    },
+    {
+      "id": "brk-02",
+      "name": {
+        "ru": "Омлет с трюфелем и пармезаном",
+        "uz": "Trüfel va parmezonli omlet",
+        "en": "Truffle & Parmesan Omelette"
+      },
+      "description": {
+        "ru": "Нежный омлет из трёх яиц с тёртым пармезаном, трюфельным маслом и свежим тимьяном",
+        "uz": "Rendalangan parmezon, trüfel yog'i va yangi chaber bilan uchta tuxumdan nozik omlet",
+        "en": "Delicate three-egg omelette with grated parmesan, truffle oil and fresh thyme"
+      },
+      "price": 55000,
+      "category": "breakfast",
+      "active": true
+    },
+    {
+      "id": "brk-03",
+      "name": {
+        "ru": "Боул с авокадо и яйцом",
+        "uz": "Avokado va tuxumli bowl",
+        "en": "Avocado & Egg Bowl"
+      },
+      "description": {
+        "ru": "Свежий авокадо на ржаных тостах с яйцом пашот, рукколой и помидорами черри",
+        "uz": "Po'shert tuxum, rukkola va gilos pomidor bilan javdar tostda yangi avokado",
+        "en": "Fresh avocado on rye toast with poached egg, rocket and cherry tomatoes"
+      },
+      "price": 42000,
+      "category": "breakfast",
+      "active": true
+    },
+    {
+      "id": "sal-01",
+      "name": {
+        "ru": "Ачик-чучук",
+        "uz": "Achiq-chuchuk",
+        "en": "Achiq-Chuchuk"
+      },
+      "description": {
+        "ru": "Узбекский салат из свежих помидоров, красного лука, острого перца и зелени с ароматным хлопковым маслом",
+        "uz": "Yangi pomidor, qizil piyoz, achchiq qalampir va xushbo'y paxta moyi bilan o'zbek salati",
+        "en": "Uzbek salad of fresh tomatoes, red onion, chilli and greens with fragrant cottonseed oil"
+      },
+      "price": 22000,
+      "category": "salads",
+      "active": true
+    },
+    {
+      "id": "sal-02",
+      "name": {
+        "ru": "Салат с инжиром и рукколой",
+        "uz": "Anjir va rukkola salati",
+        "en": "Fig & Rocket Salad"
+      },
+      "description": {
+        "ru": "Свежая руккола с карамелизованным инжиром, козьим сыром, грецкими орехами и бальзамической глазурью",
+        "uz": "Karamelizatsiya qilingan anjir, echki pishlog'i, yong'oq va balzamik sir bilan yangi rukkola",
+        "en": "Fresh rocket with caramelised figs, goat cheese, walnuts and balsamic glaze"
+      },
+      "price": 45000,
+      "category": "salads",
+      "active": true
+    },
+    {
+      "id": "sal-03",
+      "name": {
+        "ru": "Греческий салат с халуми",
+        "uz": "Xalumi bilan grek salati",
+        "en": "Greek Salad with Halloumi"
+      },
+      "description": {
+        "ru": "Классический греческий салат с поджаренным халуми, оливками каламата, свежим огурцом и томатами",
+        "uz": "Qovurilgan xalumi, kalamata zaytunlari, yangi bodring va pomidor bilan klassik grek salati",
+        "en": "Classic Greek salad with grilled halloumi, Kalamata olives, cucumber and tomatoes"
+      },
+      "price": 38000,
+      "category": "salads",
+      "active": true
+    },
+    {
+      "id": "sup-01",
+      "name": {
+        "ru": "Шурпа из баранины",
+        "uz": "Qo'zilik sho'rva",
+        "en": "Lamb Shorpa"
+      },
+      "description": {
+        "ru": "Наваристый узбекский бульон с мягкой бараниной, картофелем, морковью и ароматными специями",
+        "uz": "Yumshoq qo'zi go'shti, kartoshka, sabzi va xushbo'y ziravorlar bilan quyuq o'zbek sho'rvasi",
+        "en": "Rich Uzbek broth with tender lamb, potato, carrot and aromatic spices"
+      },
+      "price": 42000,
+      "category": "soups",
+      "active": true
+    },
+    {
+      "id": "sup-02",
+      "name": {
+        "ru": "Крем-суп из тыквы",
+        "uz": "Qovoq krem-sho'rvasi",
+        "en": "Pumpkin Cream Soup"
+      },
+      "description": {
+        "ru": "Бархатный суп из запечённой тыквы с кокосовыми сливками, имбирём и поджаренными семечками",
+        "uz": "Kokos qaymoq, zanjabil va qovurilgan urug'lar bilan pishirilgan qovoqdan mahmal sho'rva",
+        "en": "Velvety roasted pumpkin soup with coconut cream, ginger and toasted seeds"
+      },
+      "price": 35000,
+      "category": "soups",
+      "active": true
+    },
+    {
+      "id": "sup-03",
+      "name": {
+        "ru": "Чорба из нута",
+        "uz": "No'xat chorba",
+        "en": "Chickpea Chorba"
+      },
+      "description": {
+        "ru": "Традиционный суп из нута с томатами, специями и свежей зеленью, подаётся с лепёшкой",
+        "uz": "Pomidor, ziravorlar va yangi ko'katlar bilan an'anaviy no'xat sho'rvasi, non bilan uzatiladi",
+        "en": "Traditional chickpea soup with tomatoes, spices and fresh herbs, served with flatbread"
+      },
+      "price": 30000,
+      "category": "soups",
+      "active": true
+    },
+    {
+      "id": "des-01",
+      "name": {
+        "ru": "Пахлава с фисташками",
+        "uz": "Pistali pahlava",
+        "en": "Pistachio Baklava"
+      },
+      "description": {
+        "ru": "Хрустящая пахлава из тончайшего теста фило с фисташками, мёдом и розовой водой",
+        "uz": "Pista, asal va atirgul suvi bilan eng ingichka filo xamirdan xrustli pahlava",
+        "en": "Crispy baklava made from the finest filo pastry with pistachios, honey and rose water"
+      },
+      "price": 28000,
+      "category": "desserts",
+      "active": true
+    },
+    {
+      "id": "des-02",
+      "name": {
+        "ru": "Crème Brûlée с кардамоном",
+        "uz": "Kardamonli Crème Brûlée",
+        "en": "Cardamom Crème Brûlée"
+      },
+      "description": {
+        "ru": "Классический крем-брюле с ароматом кардамона и хрустящей карамельной корочкой",
+        "uz": "Kardamon xushbo'yi va xrustli karamel qobig'i bilan klassik krem-brüle",
+        "en": "Classic crème brûlée infused with cardamom and a crispy caramel crust"
+      },
+      "price": 38000,
+      "category": "desserts",
+      "active": true
+    },
+    {
+      "id": "des-03",
+      "name": {
+        "ru": "Шоколадный фондан",
+        "uz": "Shokoladli fondan",
+        "en": "Chocolate Fondant"
+      },
+      "description": {
+        "ru": "Тёплый шоколадный фондан с жидкой начинкой из тёмного шоколада, подаётся с ванильным мороженым",
+        "uz": "Qora shokolad suyuq ichiga ega iliq shokoladli fondan, vanil muzqaymoq bilan uzatiladi",
+        "en": "Warm chocolate fondant with a liquid dark chocolate centre, served with vanilla ice cream"
+      },
+      "price": 45000,
+      "category": "desserts",
+      "active": true
+    }
+  ],
+  "dailySpecials": [
+    {
+      "id": "ds-01",
+      "name": {
+        "ru": "Плов по-фергански",
+        "uz": "Farg'ona uslubidagi palov",
+        "en": "Fergana-style Plov"
+      },
+      "description": {
+        "ru": "Знаменитый ферганский плов на хлопковом масле с бараниной, морковью и изюмом — рецепт нашего шеф-повара",
+        "uz": "Qo'zi go'shti, sabzi va mayiz bilan paxta moyida mashhur farg'ona palovi — oshpazimizning retsepti",
+        "en": "Famous Fergana plov cooked in cottonseed oil with lamb, carrot and raisins — our chef's recipe"
+      },
+      "price": 65000,
+      "category": "specials",
+      "active": true,
+      "badge": "Блюдо дня"
+    },
+    {
+      "id": "ds-02",
+      "name": {
+        "ru": "Сибас на гриле с лимоном",
+        "uz": "Limonli grilldagi sibas",
+        "en": "Grilled Sea Bass with Lemon"
+      },
+      "description": {
+        "ru": "Целый сибас, запечённый на углях с оливковым маслом, тимьяном и лимоном, с гарниром из свежих трав",
+        "uz": "Zaytun yog'i, chaber va limon bilan ko'mirda pishirilgan butun sibas, yangi o'tlar garnirlari bilan",
+        "en": "Whole sea bass grilled over charcoal with olive oil, thyme and lemon, served with fresh herbs"
+      },
+      "price": 120000,
+      "category": "specials",
+      "active": true,
+      "badge": "Шеф рекомендует"
+    },
+    {
+      "id": "ds-03",
+      "name": {
+        "ru": "Рибай стейк сухой выдержки",
+        "uz": "Quruq yetiltirilgan riboy steyk",
+        "en": "Dry-Aged Ribeye Steak"
+      },
+      "description": {
+        "ru": "Стейк рибай 300г сухой выдержки 28 дней, приготовленный на раскалённом гриле, с соусом из зелёного перца",
+        "uz": "28 kun quruq yetiltirilgan 300g riboy steyk, qizdirilgan grillda tayyorlangan, yashil qalampir sousi bilan",
+        "en": "300g ribeye steak, 28-day dry-aged, cooked on a scorching grill with green pepper sauce"
+      },
+      "price": 185000,
+      "category": "specials",
+      "active": true,
+      "badge": "Премиум"
+    }
+  ]
+}
